@@ -1,0 +1,11 @@
+{
+  "name": "Inferyx Chatbot",
+  "install": "./scripts/cloud-agent-install.sh",
+  "terminals": [
+    {
+      "name": "chatbot-api",
+      "command": "./scripts/run-dev-chatbot.sh"
+    }
+  ],
+  "ports": [5005]
+}
